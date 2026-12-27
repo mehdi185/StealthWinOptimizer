@@ -1,8 +1,5 @@
 # StealthWinOptimizer
 All-in-one Windows optimizer and utility with a sleek Matrix-style interface.
-Clean, tune and control your PC from a single app.
-
-Features : 
 
 ### Clean & Maintain
 - 🧹 Junk and leftover cleaner

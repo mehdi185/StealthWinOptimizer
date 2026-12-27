@@ -23,7 +23,7 @@ All-in-one Windows optimizer and utility with a sleek Matrix-style interface.
 - 🖥️ Display and 🔊 sound controls
 - 🖱️ Mouse and keyboard remapping
 - ⬇️ Built-in download manager
-- 🎨 Windows customization and wallpapers
+- 🎨 Windows customization 
 - 📊 System information
 
 \* Available features depend on your hardware.

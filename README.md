@@ -109,8 +109,6 @@
 ## 📄 License
 
 Commercial software. All rights reserved.
-To buy a license, contact us on [**Telegram**](https://t.me/stealthsoftwareadmin).
-
 ---
 
 <p align="center">

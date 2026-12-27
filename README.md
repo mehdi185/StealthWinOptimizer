@@ -1,8 +1,6 @@
-![Uploading banner.png…]()
-
+<img width="1280" height="360" alt="banner" src="https://github.com/user-attachments/assets/e556f1d8-5782-4af8-8f8d-b7a00f20a066" />
 
 <a id="top"></a>
-
 <p align="center">
   <img src="assets/banner.png" alt="Stealth Optimizer Pro – Clean, tune and control your PC from a single app" width="100%">
 </p>
